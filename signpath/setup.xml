@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SignPath artifact configuration, slug "setup".
+     Input: GitHub artifact with MEAFreeVR-Setup-1.0.0.exe. The app and the
+     uninstaller engine were signed in the previous request and are embedded in
+     this setup. Inno Setup pads ProductName to 60 characters and ProductVersion
+     to 50 characters. The &#32; entities below are spaces. Do not remove or
+     reformat them. -->
+<artifact-configuration xmlns="http://signpath.io/artifact-configuration/v1">
+  <zip-file>
+    <pe-file path="MEAFreeVR-Setup-1.0.0.exe" product-name="MEA Free VR&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;" product-version="1.0.0&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;">
+      <authenticode-sign />
+    </pe-file>
+  </zip-file>
+</artifact-configuration>

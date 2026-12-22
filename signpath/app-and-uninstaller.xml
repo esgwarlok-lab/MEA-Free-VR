@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SignPath artifact configuration, slug "app-and-uninstaller".
+     Input: GitHub artifact with MEAFreeVR.exe and uninstaller.exe (the Inno Setup
+     uninstaller engine renamed to .exe). Both files are signed in one request.
+     Inno Setup pads ProductName to 60 characters and ProductVersion to 50
+     characters in Setup and uninstaller version resources. The &#32; entities
+     below are spaces. Do not remove or reformat them. -->
+<artifact-configuration xmlns="http://signpath.io/artifact-configuration/v1">
+  <zip-file>
+    <pe-file path="MEAFreeVR.exe" product-name="MEA Free VR" product-version="1.0.0">
+      <authenticode-sign />
+    </pe-file>
+    <pe-file path="uninstaller.exe" product-name="MEA Free VR&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;" product-version="1.0.0&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;&#32;">
+      <authenticode-sign />
+    </pe-file>
+  </zip-file>
+</artifact-configuration>

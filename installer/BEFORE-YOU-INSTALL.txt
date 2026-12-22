@@ -1,0 +1,54 @@
+MEA FREE VR 1.0.0
+=================
+
+Free stereo VR setup for Mass Effect: Andromeda on Windows 10/11 (64-bit).
+
+WHAT THIS INSTALLS
+------------------
+- MEA Free VR: a small launcher and installer app. No administrator rights are needed.
+- Start Menu shortcuts and an optional desktop shortcut.
+- Short user guides.
+
+After setup opens MEA Free VR, click "Install / Repair Mod". The app then downloads
+these free community components from their official public sources, checks their
+SHA-256 hashes, and installs them:
+
+1. Geo-11 v0.6.56, VirtualReality / VRScreenCap-OpenXR package (Katanga VR output).
+2. Mass Effect Andromeda 3D fix v1.21 (HelixMod, by DarkStarSword, Helifax and
+   contributors). The installer patches d3dx.ini to enable Geo-11.
+3. Osiris VR Viewer v1.57 (free, open source, MIT), a full-resolution OpenXR viewer.
+
+The download is about 30 MB. The app needs an internet connection for this step.
+The Geo-11 and Andromeda fix files are placed in your game folder. Original files
+with the same names are backed up first. Osiris is installed inside the app folder.
+
+WHAT YOU NEED
+-------------
+- Mass Effect: Andromeda on Steam or EA app, installed on this PC.
+- A PC VR headset and a working OpenXR runtime (for example SteamVR, Meta Quest
+  Link, Pimax OpenXR, or Virtual Desktop). Wired PCVR is recommended.
+- Windows 10 or 11, 64-bit. Windows tar.exe is used to unpack the 3D fix.
+
+WHAT YOU GET - AND WHAT YOU DO NOT GET
+--------------------------------------
+This is free stereo 3D in VR: the game renders two true stereo views, and Osiris
+shows them on a large curved screen in your headset. Optional head-look is done
+with Osiris mouse or gamepad emulation (drivers or admin rights may be needed).
+It is NOT a native VR conversion. It does not add motion controllers, room-scale
+movement, or hand interaction. It is not a paid vorpX setup and does not use vorpX.
+
+Optional first-person camera mods (Nexus Mods, applied with Frosty Mod Manager)
+make the view much closer to first person. They are not included and are not
+needed for stereo VR. The app links to them and explains how to apply them.
+
+UNINSTALL
+---------
+Uninstalling MEA Free VR first removes the Geo-11 files from the game folder and
+restores any files that were backed up. Game saves and Frosty mods are not touched.
+You can also use "Remove Mod" in the app at any time.
+
+NO AFFILIATION
+--------------
+MEA Free VR is not affiliated with BioWare, Electronic Arts, HelixMod, the Geo-11
+authors, or Osiris VR Viewer. All third-party components keep their own licenses
+and credits. This installer does not bundle those components.

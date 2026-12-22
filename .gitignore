@@ -1,0 +1,10 @@
+.buildtools/
+.freebuff/
+build/
+dist/
+test-install/
+*.log
+*.pfx
+*.p12
+*.pvk
+*.key

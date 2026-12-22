@@ -1,0 +1,53 @@
+FIRST-PERSON CAMERA MODS FOR MASS EFFECT: ANDROMEDA (OPTIONAL)
+=============================================================
+
+These free community mods add a first-person camera. They make the Geo-11 VR view
+feel much more like a real VR game. They are NOT included in MEA Free VR and are
+NOT needed for stereo VR. All credits go to their authors.
+
+MOD LINKS (Nexus Mods, free account needed)
+-------------------------------------------
+First Person Toggle (mod 771):
+https://www.nexusmods.com/masseffectandromeda/mods/771
+
+First Person Exploration (mod 848):
+https://www.nexusmods.com/masseffectandromeda/mods/848
+
+First Person Conversations (mod 845):
+https://www.nexusmods.com/masseffectandromeda/mods/845
+
+Frosty Mod Manager (GitHub releases, free):
+https://github.com/CadeEvs/FrostyToolsuite/releases/latest
+
+HOW TO APPLY
+------------
+1. Run Mass Effect: Andromeda once without mods. Close it.
+2. Download Frosty Mod Manager and unpack it to its own folder. Do not put it in
+   the game folder.
+3. Download the camera mods you want from Nexus Mods.
+4. Right-click FrostyModManager.exe and choose "Run as administrator".
+5. In Frosty Mod Manager, click "New" or "Scan for games", select your Mass Effect:
+   Andromeda folder, and choose MassEffectAndromeda.exe.
+6. Drag the downloaded mod files into the left side of Frosty Mod Manager. If a zip
+   does not import, unpack it and drag the .fbmod file instead.
+7. Select the mods you want on the left, click "Apply Mod(s)", and wait for Frosty
+   to finish. The mods should move to the right side.
+8. In MEA Free VR, click "Open Osiris" and wait for Osiris to start.
+9. In Frosty Mod Manager, click "Launch". Frosty must launch the game for the
+   camera mods to load. Geo-11 still loads when Frosty starts the game.
+   Do NOT use "Launch VR" for a Frosty launch; it starts the game without Frosty.
+
+IMPORTANT NOTES
+---------------
+- Frosty Mod Manager works best with the Steam version of Andromeda. The EA app
+  version may need FrostyFix or DatapathFix; check the modding guide on Nexus Mods.
+- Frosty Mod Manager runs as administrator. If you want Osiris head tracking to
+  reach the game, run Osiris as administrator too, or use a headset runtime that
+  does not block input from normal apps.
+- To remove camera mods, open Frosty Mod Manager, select the applied mods, remove
+  them, and click "Apply Mod(s)" again.
+- To remove the Geo-11 stereo mod only, click "Remove Mod" in MEA Free VR. Frosty
+  mods and game saves are not touched.
+
+If a first-person mod or lens-flare remover is not required for you, skip this page.
+The game still renders in true stereo 3D without it.
